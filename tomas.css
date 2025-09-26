@@ -1,22 +1,21 @@
-/*selector de ID*/
+/*Selector ID*/
 #p1{
-    color:green;
+  color:rgb(99, 90, 67);
 }
-/*selector de etiqueta*/
-h1{
-    color:red;
+/*Selector de etiqueta*/
+h1 {
+  color:rgb(214, 190, 137);
 }
-h2{
-    color:blue;
+h2 {
+  color:rgb(136, 128, 81);
 }
-/*selector de clase*/
+/*Selector de clase*/
 .oscuro{
-    background-color: black;
-    color:white;
+  background-color: black;
+  color:rgb(116, 77, 77);
 }
-
 header {
-  background-image: url("./fondo.png");
+  background-image: url("./OIP.jpg");
   background-size: cover;
   background-position: center;
   text-align: center;
@@ -24,14 +23,14 @@ header {
 }
 
 footer {
-  background-color: #8b5e3c;
-  color: #fff8ec;
+  background-color: #ec7112;
+  color: #726b5e;
   text-align: center;
   padding: 1rem;
 }
 
 footer a {
-  color: #fff8ec;
+  color: #d4962c;
   text-decoration: none;
   font-weight: bold;
   transition: color 0.3s ease;
@@ -41,5 +40,5 @@ footer a {
 }
 
 footer a:hover {
-  color: rgb(25, 0, 255);
+  color: rgb(238, 204, 10);
 }

@@ -4,7 +4,7 @@
 }
 /*Selector de etiqueta*/
 h1 {
-  color:rgb(214, 190, 137);
+  color:rgb(216, 152, 15);
 }
 h2 {
   color:rgb(136, 128, 81);
@@ -15,7 +15,7 @@ h2 {
   color:rgb(116, 77, 77);
 }
 header {
-  background-image: url("./OIP.jpg");
+  background-image: url("./istockphoto-499463233-612x612.jpg");
   background-size: cover;
   background-position: center;
   text-align: center;
